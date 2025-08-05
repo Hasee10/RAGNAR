@@ -1,0 +1,13 @@
+# Python Basics - Variables and Data Types
+name = "Alice"
+age = 30
+height = 1.75
+is_student = True
+
+# Lists and dictionaries
+fruits = ["apple", "banana", "orange"]
+person = {"name": "Bob", "age": 25}
+
+# Basic operations
+result = 10 + 5
+message = f"Hello, {name}!"

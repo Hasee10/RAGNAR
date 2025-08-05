@@ -1,0 +1,22 @@
+# Python Web Development Basics
+# Using Flask
+from flask import Flask, request, jsonify
+
+app = Flask(__name__)
+
+@app.route('/')
+def home():
+    return "Hello, World!"
+
+@app.route('/api/users', methods=['GET'])
+def get_users():
+    users = [{"name": "Alice"}, {"name": "Bob"}]
+    return jsonify(users)
+
+@app.route('/api/users', methods=['POST'])
+def create_user():
+    data = request.get_json()
+    return jsonify({"message": "User created", "data": data})
+
+if __name__ == '__main__':
+    app.run(debug=True)

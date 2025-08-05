@@ -1,0 +1,15 @@
+# Python Functions
+def greet(name):
+    """Simple greeting function"""
+    return f"Hello, {name}!"
+
+def calculate_area(length, width):
+    """Calculate area of rectangle"""
+    return length * width
+
+# Function with default parameters
+def create_user(name, age=18, city="Unknown"):
+    return {"name": name, "age": age, "city": city}
+
+# Lambda functions
+square = lambda x: x ** 2
